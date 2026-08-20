@@ -1,3 +1,5 @@
+
+
 ---
 title: 新浪微博命令行
 ---
@@ -53,8 +55,8 @@ weibocli --help
 ### 3.3 登陆
 
 ```sh
-weiboocli -lg
-weiboocli -alg
+weibocli -lg
+weibocli -alg
 ```
 
 #### 3.3.1 手动输入登陆
